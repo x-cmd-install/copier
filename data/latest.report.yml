@@ -7,7 +7,7 @@ about:
   latestVersion: "v9.19.1"
   latestRelease: "v9.19.1"
   latestPrerelease: "v3.0.0-beta1"
-  collectedAt: 2026-12-02T21:23:55Z
+  collectedAt: 2026-12-04T00:56:35Z
 timeline:
   created: 2011-11-01
   lastCommit: 2026-11-26
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-10-13
   lastPrerelease: 2020-03-18
 popularity:
-  star: 3752
+  star: 3756
   watcher: 18
   fork: 280
   release: 78
@@ -30,7 +30,7 @@ language:
 totalBytes: 756707
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
     mergedPR: 16
     openPR: 7
@@ -38,44 +38,44 @@ recent:
     openIssue: 4
     commit: 16
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 2
-    mergedPR: 58
+    mergedPR: 55
     openPR: 18
     closedIssue: 5
     openIssue: 5
     commit: 59
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 3
-    mergedPR: 78
+    mergedPR: 76
     openPR: 18
     closedIssue: 7
     openIssue: 6
     commit: 85
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 10
-    mergedPR: 165
+    mergedPR: 163
     openPR: 23
     closedIssue: 13
     openIssue: 11
     commit: 185
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 22
     mergedPR: 371
     openPR: 33
     closedIssue: 33
-    openIssue: 23
+    openIssue: 22
     commit: 412
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 34
     mergedPR: 710
     openPR: 53
     closedIssue: 85
-    openIssue: 54
+    openIssue: 53
     commit: 773
 total:
   release: 78
@@ -86,7 +86,7 @@ total:
   commit: 2426
 ---
 path: /home/runner/.x-repo/github.com/copier-org/copier
-collectedAt: 2026-12-02T21:23:56Z
+collectedAt: 2026-12-04T00:56:37Z
 loc:
   Python:
     code: 19624
