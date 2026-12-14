@@ -14,11 +14,11 @@ x install copier
 
 ## Code insight
 
-Total: **20,551** lines of code across **112** files in the top 5 languages.
+Total: **20,644** lines of code across **112** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 19,715 | 969 | 2,455 | 69 |
+| Python | 19,808 | 968 | 2,465 | 69 |
 | Toml | 323 | 5 | 42 | 6 |
 | Yaml | 211 | 2 | 17 | 26 |
 | Svg | 157 | 0 | 0 | 2 |
@@ -33,26 +33,26 @@ Total: **20,551** lines of code across **112** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v9.19.1` (2026-10-13)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-14
 
 ## Popularity
 
-- **Stars**: 3,781 · **Forks**: 285 · **Open issues**: 651 · **Contributors**: 128
+- **Stars**: 3,784 · **Forks**: 286 · **Open issues**: 651 · **Contributors**: 129
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 1780 · **Open PRs**: 63 · **Closed issues**: 556 · **Open issues**: 95 · **Commits**: 2427
+- **Releases**: 78 · **Merged PRs**: 1781 · **Open PRs**: 63 · **Closed issues**: 557 · **Open issues**: 94 · **Commits**: 2428
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 17 | 6 | 2 | 3 | 17 |
-| last60d | 2026-10-14 | 0 | 44 | 19 | 4 | 4 | 43 |
-| 90d | 2026-09-14 | 2 | 71 | 19 | 8 | 6 | 74 |
-| last180d | 2026-06-16 | 9 | 158 | 23 | 14 | 9 | 172 |
-| 360d | 2025-12-18 | 22 | 363 | 34 | 33 | 21 | 405 |
-| last720d | 2024-12-23 | 34 | 702 | 53 | 85 | 52 | 765 |
+| 30d | 2026-11-14 | 0 | 18 | 6 | 3 | 2 | 18 |
+| last60d | 2026-10-15 | 0 | 45 | 19 | 5 | 3 | 44 |
+| 90d | 2026-09-15 | 2 | 72 | 19 | 9 | 5 | 75 |
+| last180d | 2026-06-17 | 9 | 159 | 23 | 14 | 8 | 173 |
+| 360d | 2025-12-19 | 22 | 364 | 34 | 34 | 20 | 406 |
+| last720d | 2024-12-24 | 34 | 703 | 53 | 86 | 51 | 766 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for copier lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:16:15Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:57:26Z._
