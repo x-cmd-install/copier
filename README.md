@@ -33,26 +33,26 @@ Total: **20,619** lines of code across **109** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v9.19.1` (2026-10-13)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 3,786 · **Forks**: 286 · **Open issues**: 651 · **Contributors**: 132
+- **Stars**: 3,787 · **Forks**: 287 · **Open issues**: 651 · **Contributors**: 132
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 1815 · **Open PRs**: 53 · **Closed issues**: 558 · **Open issues**: 93 · **Commits**: 2463
+- **Releases**: 78 · **Merged PRs**: 1817 · **Open PRs**: 55 · **Closed issues**: 558 · **Open issues**: 93 · **Commits**: 2465
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 46 | 5 | 4 | 1 | 53 |
-| last60d | 2026-10-17 | 0 | 75 | 9 | 6 | 2 | 79 |
-| 90d | 2026-09-17 | 2 | 105 | 9 | 10 | 4 | 110 |
-| last180d | 2026-06-19 | 9 | 188 | 13 | 15 | 7 | 208 |
-| 360d | 2025-12-21 | 22 | 398 | 24 | 35 | 19 | 441 |
-| last720d | 2024-12-26 | 34 | 736 | 43 | 86 | 50 | 801 |
+| 30d | 2026-11-17 | 0 | 48 | 7 | 4 | 1 | 55 |
+| last60d | 2026-10-18 | 0 | 73 | 9 | 6 | 2 | 81 |
+| 90d | 2026-09-18 | 2 | 106 | 11 | 10 | 3 | 112 |
+| last180d | 2026-06-20 | 9 | 190 | 15 | 15 | 7 | 210 |
+| 360d | 2025-12-22 | 22 | 400 | 26 | 35 | 19 | 443 |
+| last720d | 2024-12-27 | 34 | 737 | 45 | 86 | 50 | 803 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for copier lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:17:40Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:18:34Z._
