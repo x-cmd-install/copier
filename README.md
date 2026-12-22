@@ -14,11 +14,11 @@ x install copier
 
 ## Code insight
 
-Total: **20,619** lines of code across **109** files in the top 5 languages.
+Total: **20,738** lines of code across **109** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 19,814 | 966 | 2,469 | 68 |
+| Python | 19,933 | 976 | 2,485 | 68 |
 | Toml | 294 | 5 | 34 | 4 |
 | Yaml | 211 | 2 | 17 | 26 |
 | Svg | 157 | 0 | 0 | 2 |
@@ -33,26 +33,35 @@ Total: **20,619** lines of code across **109** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v9.19.1` (2026-10-13)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-21
 
 ## Popularity
 
-- **Stars**: 3,795 · **Forks**: 286 · **Open issues**: 652 · **Contributors**: 132
+- **Stars**: 3,796 · **Forks**: 286 · **Open issues**: 652 · **Contributors**: 134
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 1828 · **Open PRs**: 56 · **Closed issues**: 558 · **Open issues**: 94 · **Commits**: 2476
+- **Releases**: 78 · **Merged PRs**: 1830 · **Open PRs**: 59 · **Closed issues**: 561 · **Open issues**: 91 · **Commits**: 2478
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 57 | 9 | 3 | 2 | 49 |
-| last60d | 2026-10-22 | 0 | 82 | 9 | 5 | 3 | 82 |
-| 90d | 2026-09-22 | 2 | 114 | 12 | 10 | 4 | 119 |
-| last180d | 2026-06-24 | 8 | 196 | 16 | 15 | 8 | 212 |
-| 360d | 2025-12-26 | 22 | 409 | 27 | 35 | 19 | 451 |
-| last720d | 2024-12-31 | 34 | 740 | 46 | 86 | 51 | 810 |
+| 30d | 2026-11-22 | 0 | 59 | 12 | 4 | 1 | 51 |
+| last60d | 2026-10-23 | 0 | 84 | 12 | 6 | 2 | 84 |
+| 90d | 2026-09-23 | 2 | 116 | 15 | 11 | 3 | 121 |
+| last180d | 2026-06-25 | 8 | 198 | 19 | 17 | 6 | 214 |
+| 360d | 2025-12-27 | 22 | 411 | 30 | 38 | 16 | 453 |
+| last720d | 2025-01-01 | 34 | 742 | 49 | 89 | 48 | 812 |
+
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/copier). **1** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `9.19.1` | ✅ latest |
+| Nix unstable | `9.17.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -63,4 +72,4 @@ Install metadata for copier lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:17:06Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:32:30Z._
