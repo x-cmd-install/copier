@@ -1,7 +1,7 @@
 - repo: homebrew
   srcname: copier
   visiblename: copier
-  version: 9.19.1
+  version: 9.19.2
   origversion: null
   status: newest
   summary: Utility for rendering projects templates
