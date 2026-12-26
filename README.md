@@ -33,26 +33,26 @@ Total: **21,287** lines of code across **109** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v9.19.2` (2026-12-22)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-25
 
 ## Popularity
 
-- **Stars**: 3,801 · **Forks**: 287 · **Open issues**: 652 · **Contributors**: 135
+- **Stars**: 3,802 · **Forks**: 287 · **Open issues**: 652 · **Contributors**: 135
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 1849 · **Open PRs**: 52 · **Closed issues**: 562 · **Open issues**: 90 · **Commits**: 2500
+- **Releases**: 79 · **Merged PRs**: 1852 · **Open PRs**: 50 · **Closed issues**: 562 · **Open issues**: 90 · **Commits**: 2503
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 62 | 5 | 4 | 0 | 73 |
-| last60d | 2026-10-26 | 1 | 102 | 5 | 7 | 1 | 106 |
-| 90d | 2026-09-26 | 3 | 133 | 8 | 12 | 2 | 143 |
-| last180d | 2026-06-28 | 9 | 214 | 12 | 18 | 5 | 236 |
-| 360d | 2025-12-30 | 23 | 428 | 23 | 39 | 15 | 475 |
-| last720d | 2025-01-04 | 35 | 761 | 42 | 90 | 47 | 834 |
+| 30d | 2026-11-26 | 1 | 64 | 2 | 4 | 0 | 76 |
+| last60d | 2026-10-27 | 1 | 99 | 3 | 7 | 1 | 109 |
+| 90d | 2026-09-27 | 3 | 136 | 6 | 12 | 2 | 146 |
+| last180d | 2026-06-29 | 9 | 217 | 9 | 18 | 5 | 239 |
+| 360d | 2025-12-31 | 23 | 431 | 21 | 39 | 15 | 478 |
+| last720d | 2025-01-05 | 35 | 763 | 40 | 90 | 47 | 837 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for copier lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:44:02Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:39:06Z._
