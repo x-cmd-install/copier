@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/copier-org/copier/releases/493454799",
-  "assets_url": "https://api.github.com/repos/copier-org/copier/releases/493454799/assets",
-  "upload_url": "https://uploads.github.com/repos/copier-org/copier/releases/493454799/assets{?name,label}",
-  "html_url": "https://github.com/copier-org/copier/releases/tag/v9.19.2",
-  "id": 493454799,
+  "url": "https://api.github.com/repos/copier-org/copier/releases/499694987",
+  "assets_url": "https://api.github.com/repos/copier-org/copier/releases/499694987/assets",
+  "upload_url": "https://uploads.github.com/repos/copier-org/copier/releases/499694987/assets{?name,label}",
+  "html_url": "https://github.com/copier-org/copier/releases/tag/v9.19.3",
+  "id": 499694987,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOACkMOM4daYXP",
-  "tag_name": "v9.19.2",
+  "node_id": "RE_kwDOACkMOM4dyL2L",
+  "tag_name": "v9.19.3",
   "target_commitish": "master",
-  "name": "v9.19.2",
+  "name": "v9.19.3",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-22T20:00:41Z",
-  "updated_at": "2026-12-22T20:03:58Z",
-  "published_at": "2026-12-22T20:02:36Z",
+  "created_at": "2026-12-27T14:54:28Z",
+  "updated_at": "2026-12-27T15:25:15Z",
+  "published_at": "2026-12-27T15:25:15Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/copier-org/copier/tarball/v9.19.2",
-  "zipball_url": "https://api.github.com/repos/copier-org/copier/zipball/v9.19.2",
-  "body": "### Changed\r\n\r\n- Raise lower bound of dunamai to v1.12.0 ([#2948](https://github.com/copier-org/copier/pull/2948)).\r\n- Read Git `core.fileMode` setting only once per run ([#2960](https://github.com/copier-org/copier/pull/2960)).\r\n\r\n### Fixed\r\n\r\n- Disable git auto maintenance and gc to avoid race conditions ([#2902](https://github.com/copier-org/copier/pull/2902)).\r\n- Use NUL-delimited Git path listings ([#2925](https://github.com/copier-org/copier/pull/2925)).\r\n- Don't capture mouse events in prompts ([#2867](https://github.com/copier-org/copier/pull/2867)).\r\n- Infer untagged commit versions so distance preserves tag order ([#2936](https://github.com/copier-org/copier/pull/2936)).\r\n- Restore compatibility with plumbum 1.6.9 ([#2947](https://github.com/copier-org/copier/pull/2947)).\r\n- Enable updating Git repositories with SHA-256 object format ([#2932](https://github.com/copier-org/copier/pull/2932), [#2963](https://github.com/copier-org/copier/pull/2963)).\r\n- Render skip-if-exists patterns after loading update answers ([#2955](https://github.com/copier-org/copier/pull/2955)).\r\n- Close the template's `os.scandir` directory scans when a render fails ([#2959](https://github.com/copier-org/copier/pull/2959)).\r\n- Isolate `git ls-remote` from enclosing repository config ([#2958](https://github.com/copier-org/copier/pull/2958)).\r\n- Fail update when git cannot reapply project changes ([#3006](https://github.com/copier-org/copier/pull/3006)).\r\n\r\n### Security\r\n\r\n- [GHSA-gphj-7pjm-g589](https://github.com/advisories/GHSA-gphj-7pjm-g589): Harden Git operations for untrusted templates.\r\n- [GHSA-6v92-69x2-366q](https://github.com/advisories/GHSA-6v92-69x2-366q): Disallow rendering `.git` metadata from templates.\r\n"
+  "tarball_url": "https://api.github.com/repos/copier-org/copier/tarball/v9.19.3",
+  "zipball_url": "https://api.github.com/repos/copier-org/copier/zipball/v9.19.3",
+  "body": "### Fixed\n\n- Remove symlinks deleted in the new template version ([#3015](https://github.com/copier-org/copier/pull/3015)).\n\n### Security\n\n- [GHSA-9chr-p9rw-f6j4](https://github.com/copier-org/copier/security/advisories/GHSA-9chr-p9rw-f6j4): Avoid running submodule filters when staging dirty local templates.\n"
 }
