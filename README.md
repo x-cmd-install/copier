@@ -37,22 +37,22 @@ Total: **21,286** lines of code across **109** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,804 · **Forks**: 286 · **Open issues**: 653 · **Contributors**: 135
+- **Stars**: 3,803 · **Forks**: 286 · **Open issues**: 653 · **Contributors**: 135
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 1866 · **Open PRs**: 55 · **Closed issues**: 562 · **Open issues**: 91 · **Commits**: 2520
+- **Releases**: 80 · **Merged PRs**: 1866 · **Open PRs**: 57 · **Closed issues**: 562 · **Open issues**: 91 · **Commits**: 2520
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 78 | 7 | 2 | 1 | 91 |
-| last60d | 2026-10-31 | 2 | 101 | 8 | 7 | 2 | 110 |
-| 90d | 2026-10-01 | 4 | 147 | 11 | 11 | 3 | 156 |
-| last180d | 2026-07-03 | 10 | 228 | 14 | 17 | 6 | 250 |
-| 360d | 2026-01-04 | 24 | 445 | 26 | 39 | 16 | 494 |
-| last720d | 2025-01-09 | 36 | 772 | 43 | 90 | 47 | 849 |
+| 30d | 2026-12-01 | 2 | 78 | 9 | 2 | 1 | 91 |
+| last60d | 2026-11-01 | 2 | 100 | 10 | 6 | 2 | 110 |
+| 90d | 2026-10-02 | 4 | 146 | 13 | 10 | 3 | 156 |
+| last180d | 2026-07-04 | 10 | 228 | 16 | 17 | 6 | 250 |
+| 360d | 2026-01-05 | 24 | 444 | 28 | 39 | 16 | 494 |
+| last720d | 2025-01-10 | 36 | 769 | 45 | 89 | 47 | 848 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for copier lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T05:59:55Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:02:37Z._
