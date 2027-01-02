@@ -1,0 +1,133 @@
+about:
+  description: "Library and command-line utility for rendering projects templates."
+  license: MIT
+  homepage: https://copier.readthedocs.io/en/stable/
+  head: 33cb975
+  archived: false
+  latestVersion: "v9.19.3"
+  latestRelease: "v9.19.3"
+  latestPrerelease: "v3.0.0-beta1"
+  collectedAt: 2027-01-02T05:52:54Z
+timeline:
+  created: 2011-11-01
+  lastCommit: 2026-12-31
+  lastVersion: 2026-12-27
+  lastRelease: 2026-12-27
+  lastPrerelease: 2020-03-18
+popularity:
+  star: 3806
+  watcher: 18
+  fork: 287
+  release: 80
+  contributor: 136
+  pullRequest: 2097
+  issue: 653
+language:
+  Python: 795170
+  Go Template: 572
+  Dockerfile: 330
+  Jinja: 73
+totalBytes: 796145
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 2
+    mergedPR: 78
+    openPR: 13
+    closedIssue: 2
+    openIssue: 1
+    commit: 92
+  last60d:
+    since: 2026-11-03
+    release: 2
+    mergedPR: 97
+    openPR: 14
+    closedIssue: 6
+    openIssue: 2
+    commit: 111
+  last90d:
+    since: 2026-10-04
+    release: 4
+    mergedPR: 144
+    openPR: 17
+    closedIssue: 10
+    openIssue: 3
+    commit: 157
+  last180d:
+    since: 2026-07-06
+    release: 10
+    mergedPR: 227
+    openPR: 19
+    closedIssue: 17
+    openIssue: 6
+    commit: 251
+  last360d:
+    since: 2026-01-07
+    release: 24
+    mergedPR: 444
+    openPR: 32
+    closedIssue: 39
+    openIssue: 16
+    commit: 495
+  last720d:
+    since: 2025-01-12
+    release: 36
+    mergedPR: 770
+    openPR: 49
+    closedIssue: 90
+    openIssue: 45
+    commit: 846
+total:
+  release: 80
+  mergedPR: 1867
+  openPR: 61
+  closedIssue: 563
+  openIssue: 90
+  commit: 2521
+---
+path: /home/runner/.x-repo/github.com/copier-org/copier
+collectedAt: 2027-01-02T05:52:56Z
+loc:
+  Python:
+    code: 20551
+    comments: 1037
+    blanks: 2559
+    files: 67
+  Toml:
+    code: 387
+    comments: 6
+    blanks: 42
+    files: 6
+  Svg:
+    code: 157
+    comments: 0
+    blanks: 0
+    files: 2
+  Json:
+    code: 121
+    comments: 0
+    blanks: 0
+    files: 9
+  Yaml:
+    code: 109
+    comments: 2
+    blanks: 11
+    files: 25
+  Markdown:
+    code: 0
+    comments: 2613
+    blanks: 1241
+    files: 14
+  Text:
+    code: 0
+    comments: 18
+    blanks: 0
+    files: 19
+total:
+  code: 21994
+  comments: 3741
+  blanks: 3924
+  files: 142
+---
+
+---
